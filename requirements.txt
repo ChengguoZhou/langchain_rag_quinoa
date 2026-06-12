@@ -1,3 +1,6 @@
+# beautifulsoup 解析爬取内容
+beautifulsoup4
+
 # LangChain
 langchain==0.3.27
 langchain-community==0.3.31
